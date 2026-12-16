@@ -31,7 +31,7 @@ jobs:
           git submodule update --init biopython
           cd biopython
           # Use commit hash if tag is still pending:
-          git checkout biopython-188
+          git checkout ae2566ef76f2ca9c13e0058da90779f5d3c5bbbb
           cd ..
 
       - name: Build wheels
